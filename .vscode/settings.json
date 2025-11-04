@@ -1,6 +1,7 @@
 {
   "editor.formatOnSave": true,
   "tailwindCSS.classFunctions": ["cva", "cx"],
+  "css.lint.unknownAtRules": "ignore",
   "editor.codeActionsOnSave": {
     "source.fixAll.biome": "explicit"
   },

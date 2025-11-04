@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Escaneia TODOS os pacotes @serrapoc */
+@source "../../node_modules/@serrapoc/*/dist/**/*.js";
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

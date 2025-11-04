@@ -115,4 +115,8 @@ export default function Page() {
 }
 ```
 
-Para um guia completo sobre como criar e utilizar módulos de páginas, consulte [MODULES_GUIDE.md](./MODULES_GUIDE.md).
+### Guias Disponíveis
+
+- **[MODULES_GUIDE.md](./MODULES_GUIDE.md)** - Guia completo sobre como criar e utilizar módulos de páginas
+- **[TAILWIND_MODULES.md](./TAILWIND_MODULES.md)** - Configurar Tailwind CSS em módulos
+- **[TAILWIND_AUTOMATION.md](./TAILWIND_AUTOMATION.md)** - Automação de Tailwind para múltiplos módulos

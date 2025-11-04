@@ -60,6 +60,19 @@ pnpm --filter @serrapoc/users run build
 pnpm --filter @serrapoc/users run dev
 ```
 
+## Tailwind CSS
+
+Este módulo usa classes Tailwind CSS. Para que os estilos funcionem no Next.js:
+
+1. O Next.js deve ter a diretiva `@source` configurada no `globals.css`:
+   ```css
+   @source "../../node_modules/@serrapoc/users/dist/**/*.js";
+   ```
+
+2. O módulo deve ser buildado antes de usar no Next.js
+
+Para mais detalhes, consulte [TAILWIND_MODULES.md](../../TAILWIND_MODULES.md).
+
 ## Exports
 
 O pacote exporta:

@@ -6,10 +6,10 @@ export interface UserListProps {
 
 export default function UsersListPage({ title = 'Users List' }: UserListProps) {
   return (
-    <div className="border border-emerald-500 p-8">
+    <div className="border border-pink-500 p-8">
       <TypographyH1 className="text-left">{title}</TypographyH1>
 
-      <TypographyH4>Lista de usuários</TypographyH4>
+      <TypographyH4 className="text-red-500">Lista de usuários</TypographyH4>
     </div>
   )
 }

@@ -1,5 +1,13 @@
-async function get(){
-  return true
+export async function getUsers(){
+  const request = await fetch('https://jsonplaceholder.typicode.com/users')
+  const response = await request.json()
+
+  return response
 }
 
-get()
+export async function getPosts(){
+  const request = await fetch('https://jsonplaceholder.typicode.com/posts')
+  const response = await request.json()
+
+  return response
+}

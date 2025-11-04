@@ -13,6 +13,7 @@ import {
   TypographyH1,
   TypographyH4,
   TypographyP,
+  Button,
 } from "@serrabits/design-system";
 import { getUsers } from "@serrapoc/api-client";
 
@@ -21,7 +22,7 @@ export interface UserListProps {
 }
 
 function UsersListPage({ title = "Users List" }: UserListProps) {
-  const { isPending, data } = useQuery({
+  const { isPending, data, refetch, isRefetching } = useQuery({
     queryKey: ["users"],
     queryFn: getUsers,
   });
@@ -34,8 +35,17 @@ function UsersListPage({ title = "Users List" }: UserListProps) {
 
       <TypographyP>Proveniente da biblioteca @serrapoc/api-client</TypographyP>
 
+      <div className="mb-4">
+        <Button
+          onClick={() => refetch()}
+          disabled={isPending || isRefetching}
+        >
+          {isRefetching ? "Recarregando..." : "Recarregar"}
+        </Button>
+      </div>
+
       <div>
-        {isPending || !data ? (
+        {isPending || isRefetching || !data ? (
           <p>loading</p>
         ) : (
           <Table>

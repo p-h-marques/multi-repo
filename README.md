@@ -6,6 +6,8 @@ Monorepo de proof of concept utilizando pnpm workspaces.
 
 ```
 multi-repo/
+├── apps/
+│   └── web/                 # Aplicação Next.js
 ├── packages/
 │   └── api-client/          # Cliente API para JSONPlaceholder
 ├── tsconfig.base.json       # Configuração TypeScript base compartilhada
@@ -16,7 +18,10 @@ multi-repo/
 
 - **pnpm** - Gerenciador de pacotes e workspaces
 - **TypeScript** - Linguagem tipada
+- **Next.js** - Framework React para aplicações web
+- **Tailwind CSS** - Framework CSS utilitário
 - **tsup** - Bundler para bibliotecas TypeScript
+- **Biome** - Linter e formatter
 
 ## Configuração TypeScript
 
@@ -25,6 +30,17 @@ O projeto utiliza um `tsconfig.base.json` na raiz que é estendido por todos os 
 - Configurações consistentes em todo o monorepo
 - Fácil manutenção de regras TypeScript
 - Compatibilidade entre pacotes
+
+## Aplicações
+
+### web
+
+Aplicação web construída com Next.js 16, React 19 e Tailwind CSS 4. Utiliza:
+- App Router do Next.js
+- TypeScript para tipagem
+- Biome para linting e formatação
+
+Ver [apps/web/README.md](./apps/web/README.md) para mais detalhes.
 
 ## Pacotes
 
@@ -54,4 +70,16 @@ pnpm -r run build
 
 ```bash
 pnpm --filter @serrapoc/api-client run build
+```
+
+### Executar aplicação web em desenvolvimento
+
+```bash
+pnpm --filter web run dev
+```
+
+### Build da aplicação web
+
+```bash
+pnpm --filter web run build
 ```

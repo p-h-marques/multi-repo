@@ -1,5 +1,5 @@
 {
-  "name": "api-client",
+  "name": "@serrapoc/api-client",
   "version": "1.0.0",
   "description": "API client for fetching users and posts",
   "type": "module",

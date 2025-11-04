@@ -1,4 +1,4 @@
-# API Client
+# @serrapoc/api-client
 
 API client package for fetching users and posts from JSONPlaceholder.
 
@@ -27,7 +27,7 @@ pnpm run dev
 After building, you can use this package in your Next.js application:
 
 ```typescript
-import { getUsers, getPosts } from 'api-client'
+import { getUsers, getPosts } from '@serrapoc/api-client'
 
 // In a Server Component or API Route
 const users = await getUsers()

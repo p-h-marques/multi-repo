@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import "@serrabits/design-system/dist/cortecloud.css"; // tema Cortecloud
 import "./globals.css";
 
 const geistSans = Geist({

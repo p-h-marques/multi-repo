@@ -372,13 +372,4 @@ pnpm --filter web add @serrapoc/products@workspace:*
 1. `pnpm -r run build` - Build tudo
 2. `pnpm --filter web run build` - Build Next.js
 
-### Para Criar Novo Módulo
-
-1. Copiar estrutura de `modules/users`
-2. Ajustar `package.json`, `tsup.config.ts`, `tsconfig.json`
-3. Criar componentes em `src/`
-4. `pnpm --filter @serrapoc/novo-modulo run build`
-5. `pnpm --filter web add @serrapoc/novo-modulo@workspace:*`
-6. Importar e usar no Next.js
-
 **✨ Tailwind funciona automaticamente para todos os módulos!**

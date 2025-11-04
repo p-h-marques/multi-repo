@@ -10,6 +10,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@serrapoc/users':
+        specifier: workspace:*
+        version: link:../../modules/users
       next:
         specifier: 16.0.1
         version: 16.0.1(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -40,6 +43,28 @@ importers:
         version: 4.1.16
       typescript:
         specifier: ^5
+        version: 5.9.3
+
+  modules/users:
+    dependencies:
+      react:
+        specifier: ^19.0.0
+        version: 19.2.0
+      react-dom:
+        specifier: ^19.0.0
+        version: 19.2.0(react@19.2.0)
+    devDependencies:
+      '@types/react':
+        specifier: ^19
+        version: 19.2.2
+      '@types/react-dom':
+        specifier: ^19
+        version: 19.2.2(@types/react@19.2.2)
+      tsup:
+        specifier: ^8.0.0
+        version: 8.5.0(jiti@2.6.1)(postcss@8.5.6)(typescript@5.9.3)
+      typescript:
+        specifier: ^5.3.0
         version: 5.9.3
 
   packages/api-client:

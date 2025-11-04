@@ -8,6 +8,8 @@ Monorepo de proof of concept utilizando pnpm workspaces.
 multi-repo/
 ├── apps/
 │   └── web/                 # Aplicação Next.js
+├── modules/
+│   └── users/               # Módulo de páginas de usuários
 ├── packages/
 │   └── api-client/          # Cliente API para JSONPlaceholder
 ├── tsconfig.base.json       # Configuração TypeScript base compartilhada
@@ -41,6 +43,16 @@ Aplicação web construída com Next.js 16, React 19 e Tailwind CSS 4. Utiliza:
 - Biome para linting e formatação
 
 Ver [apps/web/README.md](./apps/web/README.md) para mais detalhes.
+
+## Módulos
+
+### @serrapoc/users
+
+Módulo de gerenciamento de usuários que exporta páginas React para serem utilizadas no Next.js. Inclui:
+- Página de listagem de usuários
+- Página de detalhes do usuário
+
+Ver [modules/users/README.md](./modules/users/README.md) para mais detalhes.
 
 ## Pacotes
 
@@ -83,3 +95,24 @@ pnpm --filter web run dev
 ```bash
 pnpm --filter web run build
 ```
+
+### Build de um módulo específico
+
+```bash
+pnpm --filter @serrapoc/users run build
+```
+
+## Exemplo de Uso
+
+O módulo `@serrapoc/users` demonstra como exportar páginas React de um pacote interno para uso no Next.js:
+
+```tsx
+// apps/web/src/app/users/page.tsx
+import { UsersListPage } from '@serrapoc/users'
+
+export default function Page() {
+  return <UsersListPage title="All Users" />
+}
+```
+
+Para um guia completo sobre como criar e utilizar módulos de páginas, consulte [MODULES_GUIDE.md](./MODULES_GUIDE.md).

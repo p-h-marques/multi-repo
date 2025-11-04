@@ -1,15 +1,74 @@
-import { TypographyH1, TypographyH4 } from "@serrabits/design-system"
+import {
+  QueryClient,
+  QueryClientProvider,
+  useQuery,
+} from "@tanstack/react-query";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+  TypographyH1,
+  TypographyH4,
+  TypographyP,
+} from "@serrabits/design-system";
+import { getUsers } from "@serrapoc/api-client";
 
 export interface UserListProps {
-  title?: string
+  title?: string;
 }
 
-export default function UsersListPage({ title = 'Users List' }: UserListProps) {
+function UsersListPage({ title = "Users List" }: UserListProps) {
+  const { isPending, data } = useQuery({
+    queryKey: ["users"],
+    queryFn: getUsers,
+  });
+
   return (
     <div className="border border-pink-500 p-8">
       <TypographyH1 className="text-left">{title}</TypographyH1>
 
       <TypographyH4 className="text-red-500">Lista de usuários</TypographyH4>
+
+      <TypographyP>Proveniente da biblioteca @serrapoc/api-client</TypographyP>
+
+      <div>
+        {isPending || !data ? (
+          <p>loading</p>
+        ) : (
+          <Table>
+            <TableHeader>
+              <TableRow>
+                <TableHead>ID</TableHead>
+                <TableHead>Nome</TableHead>
+                <TableHead>Email</TableHead>
+              </TableRow>
+            </TableHeader>
+
+            <TableBody>
+              {data.map(user => (
+                <TableRow key={user.id}>
+                  <TableCell>{user.id}</TableCell>
+                  <TableCell>{user.name}</TableCell>
+                  <TableCell>{user.email}</TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        )}
+      </div>
     </div>
-  )
+  );
+}
+
+const queryClient = new QueryClient();
+
+export default function Wrapper(props: UserListProps) {
+  return (
+    <QueryClientProvider client={queryClient}>
+      <UsersListPage title={props.title} />
+    </QueryClientProvider>
+  );
 }

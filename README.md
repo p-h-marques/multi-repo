@@ -43,7 +43,8 @@ pnpm run nx:build
 ### 3. Desenvolvimento
 
 ```bash
-pnpm run nx:dev # Executando todos os scripts DEV
+pnpm run nx:dev       # Executando todos os scripts DEV
+pnpm run nx:web:dev   # Executando apenas o script DEV da aplicação web e de suas dependências
 ```
 
 ## Criar novos projetos

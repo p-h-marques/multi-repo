@@ -6,6 +6,13 @@
         "^build"
       ],
       "cache": true
+    },
+    "dev": {
+      "dependsOn": [
+        "^dev"
+      ],
+      "continuous": true,
+      "cache": false
     }
   }
 }

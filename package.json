@@ -8,7 +8,8 @@
     "turbo:build": "turbo run build",
     "turbo:dev": "turbo run dev",
     "nx:build": "nx run-many -t build",
-    "nx:dev": "nx run-many -t dev --maxParallel=8"
+    "nx:dev": "nx run-many -t dev --maxParallel=8",
+    "nx:web:dev": "nx run web:dev"
   },
   "keywords": [],
   "author": "",

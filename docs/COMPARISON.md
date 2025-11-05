@@ -12,23 +12,12 @@ Ambos funcionaram com sucesso, porém nos scripts de build, o NX executou a recu
 
 NX tem integração nativa com React Native, dá pra gerar código, e ele infere os scripts de start/build. Porém não fui muito a fundo pra ver se dá pra executar o projeto.
 
-## Criação de código
+## Criação de novos pacotes
 
-Consegui criar um pacote TS com apenas um comando, mas pra rodar tá sendo uma dor de cabeça...
+- Utilizando NX, consegui criar um pacote TS com apenas um comando, mas pra rodar tá sendo uma dor de cabeça.
 
-## Criação de pacote na mão
+## Resumo
 
-- Criar pasta
-- pnpm init
-- cria .gitignore
-- Troca o nome da lib
-- cria src/index.ts
-- pnpm add tsup typescript
-- cria tsup.config.ts
-- cria tsconfig.json
-- espelha package.json
-- testa scripts de build & dev
-
-## Adicionando em módulo/app
-
-- pnpm -filter web add @serrapoc/translations@workspace:*
+- NX oferece uma CLI mais interativa durante o desenvolvimento, além de ter a feature de visualizar o gráfico de dependências entre as aplicações.
+- Geração de código do NX me parece que mais atrapalha do que ajuda, ainda precisa de muito ajuste manual pra funcionar com as aplicações já existentes.
+- Turborepo é mais leve e simples.

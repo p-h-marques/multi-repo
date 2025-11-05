@@ -23,6 +23,9 @@ importers:
       '@serrabits/design-system':
         specifier: ^0.0.63
         version: 0.0.63(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(vite@7.1.12(@types/node@20.19.24)(jiti@2.6.1)(less@4.4.2)(lightningcss@1.30.2)(sass-embedded@1.93.3)(sass@1.93.3)(terser@5.44.0)(yaml@2.8.1))
+      '@serrapoc/translations':
+        specifier: workspace:^
+        version: link:../../packages/translations
       '@serrapoc/users':
         specifier: workspace:*
         version: link:../../modules/users
@@ -66,6 +69,9 @@ importers:
       '@serrapoc/api-client':
         specifier: workspace:^
         version: link:../../packages/api-client
+      '@serrapoc/translations':
+        specifier: workspace:^
+        version: link:../../packages/translations
       '@tanstack/react-query':
         specifier: ^5.90.6
         version: 5.90.6(react@19.2.0)
@@ -96,6 +102,15 @@ importers:
         version: 8.5.0(jiti@2.6.1)(postcss@8.5.6)(typescript@5.9.3)(yaml@2.8.1)
       typescript:
         specifier: ^5.3.0
+        version: 5.9.3
+
+  packages/translations:
+    dependencies:
+      tsup:
+        specifier: ^8.0.0
+        version: 8.5.0(jiti@2.6.1)(postcss@8.5.6)(typescript@5.9.3)(yaml@2.8.1)
+      typescript:
+        specifier: ^5.9.3
         version: 5.9.3
 
 packages:

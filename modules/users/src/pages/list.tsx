@@ -16,6 +16,7 @@ import {
   Button,
 } from "@serrabits/design-system";
 import { getUsers } from "@serrapoc/api-client";
+import translations from "@serrapoc/translations";
 
 export interface UserListProps {
   title?: string;
@@ -31,9 +32,9 @@ function UsersListPage({ title = "Users List" }: UserListProps) {
     <div className="border border-pink-500 p-8">
       <TypographyH1 className="text-left">{title}</TypographyH1>
 
-      <TypographyH4 className="text-red-500">Lista de usuários</TypographyH4>
+      <TypographyH4 className="text-red-500">{translations.usersList}</TypographyH4>
 
-      <TypographyP>Proveniente da biblioteca @serrapoc/api-client</TypographyP>
+      <TypographyP>{translations.from}</TypographyP>
 
       <div className="mb-4">
         <Button

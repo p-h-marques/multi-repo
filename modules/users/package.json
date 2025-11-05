@@ -41,6 +41,7 @@
   "dependencies": {
     "@serrabits/design-system": "^0.0.63",
     "@serrapoc/api-client": "workspace:^",
+    "@serrapoc/translations": "workspace:^",
     "@tanstack/react-query": "^5.90.6"
   }
 }

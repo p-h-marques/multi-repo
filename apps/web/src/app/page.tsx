@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import translations from '@serrapoc/translations'
 
 export default function Home() {
   return (
@@ -6,10 +7,10 @@ export default function Home() {
       <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white sm:items-start">
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
           <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black">
-            Hello world!!
+            {translations.hello}
           </h1>
 
-          <Link href="/users">Ir para página de usuários</Link>
+          <Link href="/users">{translations.goToUsers}</Link>
         </div>
       </main>
     </div>

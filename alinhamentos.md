@@ -14,3 +14,10 @@
   - CLI interativa
   - Gráfico de dependências
   - Identificação de cache local mais rápido do que o Turborepo
+
+# Papo 01
+
+- Não precisa separar módulos e pacotes
+- Coisas compartilhadas apenas se elas demonstrarem a necessidade
+- Apps são lego de features
+- Implementar primeiro épico
